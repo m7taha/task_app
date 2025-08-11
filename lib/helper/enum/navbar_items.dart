@@ -1,0 +1,1 @@
+enum NavbarItems { PRODUCTS, CATEGORIES, FAVOURITES, USER }

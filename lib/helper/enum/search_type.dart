@@ -1,0 +1,1 @@
+enum SearchType { PRODUCTS, FAVOURITES, CATEGORIES }
